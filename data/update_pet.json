@@ -1,0 +1,18 @@
+{
+  "id": 67,
+  "category": {
+    "id": 67,
+    "name": "Flatline"
+  },
+  "name": "Flatline",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 67,
+      "name": "Flatline"
+    }
+  ],
+  "status": "available"
+}

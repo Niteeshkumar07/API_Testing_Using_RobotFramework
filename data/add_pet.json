@@ -1,0 +1,18 @@
+{
+  "id": 67,
+  "category": {
+    "id": 67,
+    "name": "Dogesh"
+  },
+  "name": "Dogesh",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 67,
+      "name": "Dogesh"
+    }
+  ],
+  "status": "available"
+}
